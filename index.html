@@ -31,6 +31,7 @@
         <ul class="nav flex-column ms-3">
             <li><a class="nav-link nivel2" href="#0101">Sistemas de Referência Cartográfica</a></li>
             <li><a class="nav-link nivel2" href="#0102">Dicas e instruções importantes</a></li>
+            <li><a class="nav-link nivel2" href="#0103">Sobre a aplicação</a></li>
         </ul>
 
         <a class="nav-link nivel1" href="#02">Disponibilização dos dados</a>
@@ -67,7 +68,7 @@
                 <ul class="collapse ms-3" id="submenu-0403">
                     <li><a class="nav-link nivel2" href="#040301">Aspectos gerais</a></li>
                     <li><a class="nav-link nivel2" href="#040302">Logradouros</a></li>
-                    <li><a class="nav-link nivel2" href="#040303">SQL</a></li>
+                    <li><a class="nav-link nivel2" href="#040303">Número do contribuinte (ou IPTU ou SQL)</a></li>
                     <li><a class="nav-link nivel2" href="#040304">Coordenadas</a></li>
                     <li><a class="nav-link nivel2" href="#040305">Nominatim</a></li>
                     <li><a class="nav-link nivel2" href="#040306">Open location code</a></li>
@@ -134,6 +135,8 @@
             <li><a class="nav-link nivel2" href="#0604">Como fazer o download de plantas e imagens?</a></li>
             <li><a class="nav-link nivel2" href="#0606">Como consultar dados de alvarás?</a></li>
             <li><a class="nav-link nivel2" href="#0607">Como consultar dados do zoneamento para um lote?</a></li>
+            <li><a class="nav-link nivel2" href="#0608">Como fazer o download de arquivos DXF no GeoSampa? </a></li>
+            <li><a class="nav-link nivel2" href="#0609">Como obter coordenadas geográficas no GeoSampa?  </a></li>
         </ul>
 
         <a class="nav-link nivel1" href="#07">Saiba mais</a>
@@ -207,6 +210,8 @@
                     <p> O GeoSampa Intranet passou por uma reformulação da Interface de navegação. Este tutorial é relacionado à essa nova versão. Nos 
                         próximos meses, a versão antiga e nova do GeoSampa irão coexistir para que façamos uma transição tranquila. A seguir, deixamos os 
                         links de acesso das diferentes versões. </p>
+
+
                     
                     <div class="table-responsive">
 
@@ -230,6 +235,18 @@
                             </table>
 
                     </div>
+
+                    <h2 id="0102">Como devo fazer a referência ao GeoSampa ao usar os dados do portal em meus trabalhos?</h2>
+                <p> A utilização dos dados do GeoSampa em trabalhos acadêmicos, técnicos, relatórios, mapas, estudos e publicações deve ser acompanhada 
+                    da identificação da fonte, com indicação da Prefeitura de São Paulo e, preferencialmente, da camada de informação utilizada e da data
+                     de acesso. </p>
+                <p> <strong>Por exemplo:</strong></p>
+                <p> <i>Fonte: GeoSampa, Prefeitura do Município de São Paulo, [nome da camada], acesso em [data].</i></p>
+                <p> Caso os dados tenham sido reprocessados ou utilizados para a elaboração de novos produtos como mapas, tabelas, imagens, etc. 
+                    recomenda-se informar que o produto foi elaborado, a partir dos dados do GeoSampa. </p>
+                <p> <strong>Por exemplo:</strong></p>
+                <p> <i>Fonte: Elaboração própria, com base em dados do GeoSampa - Prefeitura do Município de São Paulo, [nome da camada], acesso em [data].</i>
+                    </p>
 
                 <h1 id="01">Especificações técnicas</h1>
 
@@ -278,6 +295,23 @@
                         <p> Verifique se seu bloqueador de “pop-up” está desativado. Caso contrário, alguns downloads podem ser bloqueados.</p>
                         <p> Para evitar possíveis erros, sugerimos realizar periodicamente a limpeza do cache do seu navegador. Para isso, basta acionar o 
                             atalho <i>Ctrl + Shift + Del.</i></p>
+
+                    <h2 id="0103">Sobre a aplicação</h2>
+                        <p> O GeoSampa foi desenvolvido a partir do GIFramework Maps, aplicação de mapas web de código aberto criada 
+                            e mantida pela equipe de GIS do Dorset Council (Reino Unido) e reconhecida como projeto OSGeo.</p>
+                        <p>A versão utilizada pela Prefeitura de São Paulo contém adaptações realizadas pela Prodam e pela Secretaria Municipal de Urbanismo
+                             e Licenciamento (SMUL). O Dorset Council não endossa nem se responsabiliza por esta implementação.</p>
+                             <ul>
+                                <li><strong><a href="https://github.com/Dorset-Council-UK/GIFramework-Maps" target="_blank">
+                                    Código fonte original</a></strong></li>
+                                <li><strong><a href="https://www.osgeo.org/projects/giframework-maps/" target="_blank">
+                                    Página do projeto na OSGeo</a></strong></li>
+                                <li> <strong>Licença do software:</strong> <a href="https://github.com/Dorset-Council-UK/GIFramework-Maps/blob/main/LICENCE" target="_blank">
+                                    MIT License </a> </li>
+                                <li> <strong>Licença dos dados:</strong> A licença <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" > 
+                                    <strong> CC BY-SA</strong> </a> exibida no mapa aplica-se exclusivamente aos dados geoespaciais das camadas, produzidos 
+                                    pelos órgãos da Prefeitura de São Paulo. Ela não se aplica ao código da aplicação, licenciado sob os termos da MIT acima.  </li>
+                            </ul>        
                 
                 <h1 id="02">Disponibilização dos dados</h1>
 
@@ -2001,6 +2035,51 @@
                                 Impressão</strong>.</p>
 
                             <img src="imagens/060702_tela-siszon.png" class="img-conteudo">
+
+                    <h2 id="0608"> Como fazer o download de arquivos DXF no GeoSampa? </h2>
+
+                            <p> O GeoSampa disponibiliza arquivos no formato DXF, que podem ser utilizados em softwares de desenho assistido por computador (CAD). </p>
+
+                            <p> O acesso a esses arquivos é feito via <a href="#0203"> download com integração.</a> Neste caso específico, para realizá-lo, acesse o GeoSampa, 
+                            localize a área de interesse no mapa e habilite a camada "Folhas MDC/SCM 2004". </p>
+
+                            <img src=imagens/060801_folhas-mdc.png class="img-conteudo">
+
+                             <p> Em seguida, clique no local de interesse e faça o download do arquivo .zip no qual estão   os arquivos DXF e PDF da quadrícula escolhida. </p> 
+                           
+                            <img src=imagens/060802_folhas-mdc.png class="img-conteudo">
+
+                            <p> <strong>Atenção à data de referência dos dados:</strong> os arquivos DXF disponibilizados correspondem à restituição aerofotogramétrica realizada 
+                                em 2004. Portanto, representam a configuração territorial identificada naquela época e podem não refletir as alterações ocorridas posteriormente,
+                                especialmente em relação aos terrenos e às edificações. Para consultar informações mais recentes sobre essas características, 
+                                recomenda-se utilizar os dados do <strong>Digital de Terreno (MDT)</strong>  e do <strong>Modelo Digital de Superfície (MDS)</strong>, também 
+                                disponíveis no GeoSampa, cuja nuvem de pontos está disponível em formato LAZ. Veja mais sobre em <a href="#0602">
+                                "Como visualizar os dados LiDAR 3D"</a></p>
+
+                    <h2 id="0609"> Como obter coordenadas geográficas no GeoSampa?  </h2>
+
+                            <p> O GeoSampa permite consultar as coordenadas geográficas de locais e feições representados no mapa. O procedimento varia conforme se deseja 
+                                obter as coordenadas de um ponto ou de um polígono. </p>
+
+                            <p> <i>a.  Como obter as coordenadas de um ponto:</i></p>
+
+                            <ul>
+                                <li> Localize no mapa o ponto de interesse, utilizando as ferramentas de navegação ou a busca por endereço. </li>
+                                <li> Posicione o cursor ou selecione o local desejado e clique com o botão direito do mouse.</li>
+                                <li> Registre os valores apresentados, observando o sistema de referência e a unidade de medida utilizados. </li>
+                                
+                            </ul>
+
+                            <img src="imagens/060901_consultar-coordenadas.png" class="img-conteudo">
+
+                            <p>  As coordenadas de um ponto são representadas por um par de valores: latitude e longitude, quando utilizado um sistema de coordenadas geográficas.</p>
+
+                            <p> <i> b. Como obter as coordenadas de um polígono </i></p>
+                            
+                            <p>Para obter as coordenadas de todos os vértices de um polígono, é necessário acessar ou extrair sua geometria, e não apenas consultar um ponto no mapa. 
+
+                                Nesse caso você deverá fazer o <a href="#0202"> download da camada</a>, ou acessar o <a href="#0201"> webservice WFS </a>, utilizando um software 
+                                de geoprocessamento, como o QGIS para acessar os valores com maior precisão. </p>
 
                 <h1 id="07"> Saiba mais sobre o GeoSampa</h1>
 
